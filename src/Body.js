@@ -1,28 +1,25 @@
 import { useState, useEffect } from "react";
-import ContainerCard from "./ContainerCard"; // Assuming you have this component
-import resList from "./utils/mockdata"; // Initial mock data
+import ContainerCard from "./ContainerCard";
+import resList from "./utils/mockdata";
 
 const Body = () => {
   const [listOfRestaurant, setListOfRestaurant] = useState(resList);
 
-  // Fetch data from the API
   useEffect(() => {
     fetchData();
   }, []);
 
   const fetchData = async () => {
     try {
-      // Fetch data from the local API (JSON Server)
+      await new Promise((res) => setTimeout(res, 10000));
       const response = await fetch("http://localhost:5000/restaurants");
       const data = await response.json();
-      console.log("Fetched data:", data);
-      setListOfRestaurant(data); // Update state with the fetched data
+
+      setListOfRestaurant(data);
     } catch (error) {
       console.error("Error fetching data:", error);
     }
   };
-
-  console.log("Body is Rendered");
 
   return (
     <div className="body">
