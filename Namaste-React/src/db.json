@@ -1,0 +1,63 @@
+{
+  "restaurants": [
+    { "id": 1, "restaurantName": "Margherita Pizza House", "cuisineType": "Italian", "avgRating": 4.6, "deliveryTime": "30 mins", "costForTwo": "₹400", "image": "https://cdn.dummyjson.com/recipe-images/1.webp" },
+    { "id": 2, "restaurantName": "Spice Garden", "cuisineType": "Indian", "avgRating": 4.5, "deliveryTime": "28 mins", "costForTwo": "₹350", "image": "https://cdn.dummyjson.com/recipe-images/2.webp" },
+    { "id": 3, "restaurantName": "Dragon Wok", "cuisineType": "Chinese", "avgRating": 4.3, "deliveryTime": "32 mins", "costForTwo": "₹300", "image": "https://cdn.dummyjson.com/recipe-images/3.webp" },
+    { "id": 4, "restaurantName": "Burger Hub", "cuisineType": "American", "avgRating": 4.2, "deliveryTime": "25 mins", "costForTwo": "₹250", "image": "https://cdn.dummyjson.com/recipe-images/4.webp" },
+    { "id": 5, "restaurantName": "Tandoori Nights", "cuisineType": "North Indian", "avgRating": 4.7, "deliveryTime": "35 mins", "costForTwo": "₹450", "image": "https://cdn.dummyjson.com/recipe-images/5.webp" },
+
+    { "id": 6, "restaurantName": "Sushi Zen", "cuisineType": "Japanese", "avgRating": 4.8, "deliveryTime": "40 mins", "costForTwo": "₹600", "image": "https://cdn.dummyjson.com/recipe-images/6.webp" },
+    { "id": 7, "restaurantName": "Taco Fiesta", "cuisineType": "Mexican", "avgRating": 4.4, "deliveryTime": "30 mins", "costForTwo": "₹350", "image": "https://cdn.dummyjson.com/recipe-images/7.webp" },
+    { "id": 8, "restaurantName": "Mediterraneo", "cuisineType": "Mediterranean", "avgRating": 4.6, "deliveryTime": "33 mins", "costForTwo": "₹500", "image": "https://cdn.dummyjson.com/recipe-images/8.webp" },
+    { "id": 9, "restaurantName": "Pasta Palace", "cuisineType": "Italian", "avgRating": 4.5, "deliveryTime": "29 mins", "costForTwo": "₹420", "image": "https://cdn.dummyjson.com/recipe-images/9.webp" },
+    { "id": 10, "restaurantName": "Curry Leaf", "cuisineType": "South Indian", "avgRating": 4.7, "deliveryTime": "26 mins", "costForTwo": "₹300", "image": "https://cdn.dummyjson.com/recipe-images/10.webp" },
+
+    { "id": 11, "restaurantName": "BBQ Nation Style", "cuisineType": "BBQ", "avgRating": 4.6, "deliveryTime": "38 mins", "costForTwo": "₹550", "image": "https://cdn.dummyjson.com/recipe-images/11.webp" },
+    { "id": 12, "restaurantName": "Punjabi Dhaba", "cuisineType": "Punjabi", "avgRating": 4.4, "deliveryTime": "34 mins", "costForTwo": "₹380", "image": "https://cdn.dummyjson.com/recipe-images/12.webp" },
+    { "id": 13, "restaurantName": "Healthy Bowl", "cuisineType": "Salads", "avgRating": 4.3, "deliveryTime": "22 mins", "costForTwo": "₹280", "image": "https://cdn.dummyjson.com/recipe-images/13.webp" },
+    { "id": 14, "restaurantName": "Kebab Junction", "cuisineType": "Mughlai", "avgRating": 4.5, "deliveryTime": "36 mins", "costForTwo": "₹450", "image": "https://cdn.dummyjson.com/recipe-images/14.webp" },
+    { "id": 15, "restaurantName": "Thai Orchid", "cuisineType": "Thai", "avgRating": 4.6, "deliveryTime": "31 mins", "costForTwo": "₹480", "image": "https://cdn.dummyjson.com/recipe-images/15.webp" },
+
+    { "id": 16, "restaurantName": "Korean Kitchen", "cuisineType": "Korean", "avgRating": 4.7, "deliveryTime": "37 mins", "costForTwo": "₹520", "image": "https://cdn.dummyjson.com/recipe-images/16.webp" },
+    { "id": 17, "restaurantName": "Falafel House", "cuisineType": "Lebanese", "avgRating": 4.4, "deliveryTime": "28 mins", "costForTwo": "₹330", "image": "https://cdn.dummyjson.com/recipe-images/17.webp" },
+    { "id": 18, "restaurantName": "Greek Taverna", "cuisineType": "Greek", "avgRating": 4.5, "deliveryTime": "35 mins", "costForTwo": "₹500", "image": "https://cdn.dummyjson.com/recipe-images/18.webp" },
+    { "id": 19, "restaurantName": "Arabian Delights", "cuisineType": "Arabian", "avgRating": 4.6, "deliveryTime": "34 mins", "costForTwo": "₹420", "image": "https://cdn.dummyjson.com/recipe-images/19.webp" },
+    { "id": 20, "restaurantName": "Street Food Adda", "cuisineType": "Fast Food", "avgRating": 4.2, "deliveryTime": "20 mins", "costForTwo": "₹200", "image": "https://cdn.dummyjson.com/recipe-images/20.webp" },
+
+    { "id": 21, "restaurantName": "Royal Biryani", "cuisineType": "Biryani", "avgRating": 4.8, "deliveryTime": "40 mins", "costForTwo": "₹550", "image": "https://cdn.dummyjson.com/recipe-images/21.webp" },
+    { "id": 22, "restaurantName": "Cafe Mocha", "cuisineType": "Cafe", "avgRating": 4.3, "deliveryTime": "18 mins", "costForTwo": "₹250", "image": "https://cdn.dummyjson.com/recipe-images/22.webp" },
+    { "id": 23, "restaurantName": "Dessert Bliss", "cuisineType": "Desserts", "avgRating": 4.6, "deliveryTime": "22 mins", "costForTwo": "₹300", "image": "https://cdn.dummyjson.com/recipe-images/23.webp" },
+    { "id": 24, "restaurantName": "Ice Cream Factory", "cuisineType": "Ice Cream", "avgRating": 4.7, "deliveryTime": "15 mins", "costForTwo": "₹220", "image": "https://cdn.dummyjson.com/recipe-images/24.webp" },
+    { "id": 25, "restaurantName": "Sandwich Express", "cuisineType": "Snacks", "avgRating": 4.1, "deliveryTime": "19 mins", "costForTwo": "₹200", "image": "https://cdn.dummyjson.com/recipe-images/25.webp" },
+
+    { "id": 26, "restaurantName": "Continental Corner", "cuisineType": "Continental", "avgRating": 4.4, "deliveryTime": "33 mins", "costForTwo": "₹480", "image": "https://cdn.dummyjson.com/recipe-images/26.webp" },
+    { "id": 27, "restaurantName": "Veg Delight", "cuisineType": "Vegetarian", "avgRating": 4.3, "deliveryTime": "27 mins", "costForTwo": "₹300", "image": "https://cdn.dummyjson.com/recipe-images/27.webp" },
+    { "id": 28, "restaurantName": "Roll Nation", "cuisineType": "Rolls", "avgRating": 4.2, "deliveryTime": "24 mins", "costForTwo": "₹250", "image": "https://cdn.dummyjson.com/recipe-images/28.webp" },
+    { "id": 29, "restaurantName": "Seafood Shack", "cuisineType": "Seafood", "avgRating": 4.5, "deliveryTime": "38 mins", "costForTwo": "₹600", "image": "https://cdn.dummyjson.com/recipe-images/29.webp" },
+    { "id": 30, "restaurantName": "Healthy Eats", "cuisineType": "Healthy", "avgRating": 4.4, "deliveryTime": "23 mins", "costForTwo": "₹320", "image": "https://cdn.dummyjson.com/recipe-images/30.webp" },
+
+    { "id": 31, "restaurantName": "Pizza Mania", "cuisineType": "Italian", "avgRating": 4.3, "deliveryTime": "29 mins", "costForTwo": "₹380", "image": "https://cdn.dummyjson.com/recipe-images/1.webp" },
+    { "id": 32, "restaurantName": "Chinese Express", "cuisineType": "Chinese", "avgRating": 4.1, "deliveryTime": "31 mins", "costForTwo": "₹340", "image": "https://cdn.dummyjson.com/recipe-images/2.webp" },
+    { "id": 33, "restaurantName": "Bombay Bites", "cuisineType": "Street Food", "avgRating": 4.5, "deliveryTime": "22 mins", "costForTwo": "₹260", "image": "https://cdn.dummyjson.com/recipe-images/3.webp" },
+    { "id": 34, "restaurantName": "Hyderabadi Zaika", "cuisineType": "Hyderabadi", "avgRating": 4.7, "deliveryTime": "37 mins", "costForTwo": "₹500", "image": "https://cdn.dummyjson.com/recipe-images/4.webp" },
+    { "id": 35, "restaurantName": "Lucknowi Tandoor", "cuisineType": "Awadhi", "avgRating": 4.6, "deliveryTime": "39 mins", "costForTwo": "₹480", "image": "https://cdn.dummyjson.com/recipe-images/5.webp" },
+
+    { "id": 36, "restaurantName": "Bangalore Biryani House", "cuisineType": "Biryani", "avgRating": 4.5, "deliveryTime": "34 mins", "costForTwo": "₹420", "image": "https://cdn.dummyjson.com/recipe-images/6.webp" },
+    { "id": 37, "restaurantName": "Noodelicious", "cuisineType": "Asian", "avgRating": 4.2, "deliveryTime": "28 mins", "costForTwo": "₹300", "image": "https://cdn.dummyjson.com/recipe-images/7.webp" },
+    { "id": 38, "restaurantName": "Wrap & Roll", "cuisineType": "Wraps", "avgRating": 4.3, "deliveryTime": "21 mins", "costForTwo": "₹240", "image": "https://cdn.dummyjson.com/recipe-images/8.webp" },
+    { "id": 39, "restaurantName": "Sweet Tooth", "cuisineType": "Bakery", "avgRating": 4.6, "deliveryTime": "18 mins", "costForTwo": "₹280", "image": "https://cdn.dummyjson.com/recipe-images/9.webp" },
+    { "id": 40, "restaurantName": "Grill Master", "cuisineType": "Grill", "avgRating": 4.4, "deliveryTime": "36 mins", "costForTwo": "₹520", "image": "https://cdn.dummyjson.com/recipe-images/10.webp" },
+
+    { "id": 41, "restaurantName": "Urban Tadka", "cuisineType": "Indian", "avgRating": 4.5, "deliveryTime": "33 mins", "costForTwo": "₹400", "image": "https://cdn.dummyjson.com/recipe-images/11.webp" },
+    { "id": 42, "restaurantName": "Foodie Point", "cuisineType": "Multi Cuisine", "avgRating": 4.2, "deliveryTime": "27 mins", "costForTwo": "₹350", "image": "https://cdn.dummyjson.com/recipe-images/12.webp" },
+    { "id": 43, "restaurantName": "Masala Magic", "cuisineType": "Indian", "avgRating": 4.6, "deliveryTime": "31 mins", "costForTwo": "₹390", "image": "https://cdn.dummyjson.com/recipe-images/13.webp" },
+    { "id": 44, "restaurantName": "Cafe Latte", "cuisineType": "Cafe", "avgRating": 4.4, "deliveryTime": "16 mins", "costForTwo": "₹260", "image": "https://cdn.dummyjson.com/recipe-images/14.webp" },
+    { "id": 45, "restaurantName": "Desi Thali", "cuisineType": "North Indian", "avgRating": 4.7, "deliveryTime": "35 mins", "costForTwo": "₹450", "image": "https://cdn.dummyjson.com/recipe-images/15.webp" },
+
+    { "id": 46, "restaurantName": "South Spice", "cuisineType": "South Indian", "avgRating": 4.5, "deliveryTime": "29 mins", "costForTwo": "₹320", "image": "https://cdn.dummyjson.com/recipe-images/16.webp" },
+    { "id": 47, "restaurantName": "The Breakfast Club", "cuisineType": "Breakfast", "avgRating": 4.3, "deliveryTime": "20 mins", "costForTwo": "₹240", "image": "https://cdn.dummyjson.com/recipe-images/17.webp" },
+    { "id": 48, "restaurantName": "Midnight Cravings", "cuisineType": "Fast Food", "avgRating": 4.1, "deliveryTime": "25 mins", "costForTwo": "₹280", "image": "https://cdn.dummyjson.com/recipe-images/18.webp" },
+    { "id": 49, "restaurantName": "Royal Feast", "cuisineType": "Multi Cuisine", "avgRating": 4.6, "deliveryTime": "40 mins", "costForTwo": "₹600", "image": "https://cdn.dummyjson.com/recipe-images/19.webp" },
+    { "id": 50, "restaurantName": "Veggie Bowl", "cuisineType": "Healthy", "avgRating": 4.4, "deliveryTime": "23 mins", "costForTwo": "₹300", "image": "https://cdn.dummyjson.com/recipe-images/20.webp" }
+  ]
+}
