@@ -1,0 +1,32 @@
+{
+  "name": "namaste-react",
+  "version": "1.0.0",
+  "description": "This is namaste react by akshay saini",
+  "keywords": [
+    "javascript",
+    "React",
+    "Akshay",
+    "Saini"
+  ],
+  "license": "ISC",
+  "author": "Tanay Agrawal",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest",
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "json-server": "json-server --watch db.json --port 5000"
+  },
+  "dependencies": {
+    "parcel": "^2.16.1",
+    "prop-types": "^15.8.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "browserlist": [
+    "last 2 versions"
+  ],
+  "devDependencies": {
+    "json-server": "^1.0.0-beta.3"
+  }
+}

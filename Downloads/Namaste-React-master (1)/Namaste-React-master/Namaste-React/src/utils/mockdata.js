@@ -1,0 +1,223 @@
+const resList = [
+  {
+    id: "1",
+    name: "Spice Garden",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1552566626-52f8b828add9",
+    cuisines: ["Indian", "North Indian", "Thali"],
+    avgRating: 4.3,
+    deliveryTime: 32,
+    costForTwo: "₹400 for two",
+    areaName: "Indiranagar",
+  },
+  {
+    id: "2",
+    name: "Pizza Mania",
+    cloudinaryImageId:
+      "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS1xRWS1OBeTEVcbAbtD1TLZwDYvKktls-dO412kPtRK_Llaj7-q6avIZxAWbSoE0OzQjHOQVbDbL4utUJmLcPiZ8d88TLz",
+    cuisines: ["Italian", "Pizza", "Fast Food"],
+    avgRating: 4.1,
+    deliveryTime: 28,
+    costForTwo: "₹350 for two",
+    areaName: "MG Road",
+  },
+  {
+    id: "3",
+    name: "Burger Hub",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1550547660-d9450f859349",
+    cuisines: ["Burgers", "American"],
+    avgRating: 4.5,
+    deliveryTime: 22,
+    costForTwo: "₹250 for two",
+    areaName: "Koramangala",
+  },
+  {
+    id: "4",
+    name: "Sushi Express",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c",
+    cuisines: ["Japanese", "Sushi"],
+    avgRating: 4.6,
+    deliveryTime: 40,
+    costForTwo: "₹700 for two",
+    areaName: "Whitefield",
+  },
+  {
+    id: "5",
+    name: "Tandoori Flames",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398",
+    cuisines: ["Indian", "Tandoor"],
+    avgRating: 4.2,
+    deliveryTime: 35,
+    costForTwo: "₹500 for two",
+    areaName: "Jayanagar",
+  },
+  {
+    id: "6",
+    name: "Healthy Bites",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1512621776951-a57141f2eefd",
+    cuisines: ["Healthy", "Salads", "Vegan"],
+    avgRating: 4.4,
+    deliveryTime: 20,
+    costForTwo: "₹300 for two",
+    areaName: "HSR Layout",
+  },
+  {
+    id: "7",
+    name: "China Bowl",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
+    cuisines: ["Chinese", "Asian"],
+    avgRating: 4.0,
+    deliveryTime: 30,
+    costForTwo: "₹350 for two",
+    areaName: "BTM Layout",
+  },
+  {
+    id: "8",
+    name: "Royal Biryani House",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1600628422011-42f2a59f2bb4",
+    cuisines: ["Biryani", "Hyderabadi"],
+    avgRating: 4.5,
+    deliveryTime: 25,
+    costForTwo: "₹450 for two",
+    areaName: "Electronic City",
+  },
+  {
+    id: "9",
+    name: "Cafe Mocha",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+    cuisines: ["Cafe", "Coffee", "Snacks"],
+    avgRating: 4.3,
+    deliveryTime: 18,
+    costForTwo: "₹300 for two",
+    areaName: "Brigade Road",
+  },
+  {
+    id: "10",
+    name: "Wrap King",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe",
+    cuisines: ["Wraps", "Fast Food"],
+    avgRating: 4.1,
+    deliveryTime: 21,
+    costForTwo: "₹200 for two",
+    areaName: "Hebbal",
+  },
+  {
+    id: "11",
+    name: "South Feast",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398",
+    cuisines: ["South Indian"],
+    avgRating: 4.6,
+    deliveryTime: 15,
+    costForTwo: "₹180 for two",
+    areaName: "Banashankari",
+  },
+  {
+    id: "12",
+    name: "BBQ Nation Express",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1550304943-4f24f54ddde9",
+    cuisines: ["BBQ", "Grill"],
+    avgRating: 4.7,
+    deliveryTime: 45,
+    costForTwo: "₹900 for two",
+    areaName: "Sarjapur",
+  },
+  {
+    id: "13",
+    name: "Pasta Point",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1525755662778-989d0524087e",
+    cuisines: ["Italian", "Pasta"],
+    avgRating: 4.2,
+    deliveryTime: 27,
+    costForTwo: "₹350 for two",
+    areaName: "Ulsoor",
+  },
+  {
+    id: "14",
+    name: "Street Snacks",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0",
+    cuisines: ["Street Food", "Snacks"],
+    avgRating: 4.0,
+    deliveryTime: 14,
+    costForTwo: "₹120 for two",
+    areaName: "Malleshwaram",
+  },
+  {
+    id: "15",
+    name: "Kebab Junction",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1604909052743-c7e6e1c2ac5f",
+    cuisines: ["Kebabs", "Mughlai"],
+    avgRating: 4.4,
+    deliveryTime: 33,
+    costForTwo: "₹500 for two",
+    areaName: "Richmond Town",
+  },
+  {
+    id: "16",
+    name: "Chai Adda",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1523362628745-0c100150b367",
+    cuisines: ["Tea", "Snacks"],
+    avgRating: 4.3,
+    deliveryTime: 12,
+    costForTwo: "₹150 for two",
+    areaName: "KR Puram",
+  },
+  {
+    id: "17",
+    name: "Waffle World",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1499636136210-6f4ee915583e",
+    cuisines: ["Desserts", "Waffles"],
+    avgRating: 4.5,
+    deliveryTime: 25,
+    costForTwo: "₹250 for two",
+    areaName: "Vijayanagar",
+  },
+  {
+    id: "18",
+    name: "Mexican Fiesta",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1618213837799-25d1bb3389c1",
+    cuisines: ["Mexican", "Tacos", "Burritos"],
+    avgRating: 4.2,
+    deliveryTime: 29,
+    costForTwo: "₹400 for two",
+    areaName: "Domlur",
+  },
+  {
+    id: "19",
+    name: "The Breakfast Club",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1504754524473-708cdd5f076d",
+    cuisines: ["Breakfast", "Continental"],
+    avgRating: 4.6,
+    deliveryTime: 16,
+    costForTwo: "₹350 for two",
+    areaName: "Lavelle Road",
+  },
+  {
+    id: "20",
+    name: "Royal Punjab",
+    cloudinaryImageId:
+      "https://images.unsplash.com/photo-1589302168068-964664d93dc0",
+    cuisines: ["Punjabi", "Indian"],
+    avgRating: 4.3,
+    deliveryTime: 34,
+    costForTwo: "₹500 for two",
+    areaName: "Rajajinagar",
+  },
+];
+export default resList;
